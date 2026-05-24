@@ -1,36 +1,94 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI CostIQ
 
-## Getting Started
+AI CostIQ is an AI spend auditing tool built for startups and teams using multiple AI products such as ChatGPT, Claude, Cursor, GitHub Copilot, Gemini, and API-based models. The goal is to help users understand whether they are overspending and identify opportunities to reduce costs through better plan selection and alternative recommendations.
 
-First, run the development server:
+The project was built as part of the Credex Web Development Internship Round 1 assignment. The idea behind the product is to provide users with a simple way to audit their AI spending while also creating a useful lead-generation tool.
+
+## Features
+
+* AI spend input and audit flow
+* Personalized recommendations
+* Monthly and yearly savings estimates
+* AI-generated summary
+* Currency switching ($ / ₹)
+* PDF report export
+* Shareable report experience
+* Animated landing page with interactive UI
+* Lead capture flow
+
+## Tech Stack
+
+Frontend:
+
+* Next.js
+* React
+* TypeScript
+* Tailwind CSS
+* Framer Motion
+
+Backend / Services:
+
+* Supabase
+* Resend
+* Anthropic / OpenAI APIs
+
+## Running locally
+
+Clone the repository:
+
+```bash
+git clone <repository-url>
+```
+
+Move into the project:
+
+```bash
+cd ai-cost-iq
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
+
+Open:
+
+```txt
+http://localhost:3000
+```
+
+## Project Structure
+
+```txt
+app/
+components/
+lib/
+data/
+tests/
+public/
+```
+
+## Decisions
+
+1. Next.js was used because it supports routing, server actions, API routes, and deployment workflows in a single framework.
+
+2. TypeScript was preferred to avoid runtime bugs and maintain better type safety across audit logic and API integrations.
+
+3. The audit engine uses deterministic rules instead of relying entirely on AI. Recommendations involving savings calculations should be explainable and predictable.
+
+4. Email capture happens after users receive value from the tool. This keeps friction low and follows the assignment requirements.
+
+5. A futuristic animated interface was chosen to make the experience more memorable and increase the likelihood of users sharing results.
+
+## Deployment
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+URL: 
